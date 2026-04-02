@@ -1,5 +1,7 @@
+#Author:Chen LeXin
+#Date:2026/04/02
 #NUIST Quiz Game in python
-def quie():
+def quiz():
 	print("Welcome to the Animal Quiz!")
 	print("Answer the following question:")
 
@@ -13,17 +15,17 @@ def quie():
 	score=0
 
 ##Ask questions
-  for i in range(len(questions)):
-     user_answer = input(questions[i]).strip().lower()
-    if user_answer == answers[i]:
-	print("Correct!")
-	score+=1
-    else:
-	print("Incorrect!")
+	for i in range(len(questions)):
+		user_answer = input(questions[i]).strip().lower()
+		if user_answer == answers[i]:
+			print("Correct!")
+			score+=1  
+		else:
+			print("Incorrect!")
 
 ##Provide final score
-  print("\nQuiz completed!")
-  print(f"You got {score}/{len(questions)} qusetions correct.")
+	print("\nQuiz completed!")
+	print(f"You got {score}/{len(questions)} qusetions correct.")
 
 ##Run the quiz function
 quiz()
